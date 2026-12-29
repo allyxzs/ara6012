@@ -1,0 +1,33 @@
+{
+ "n": 6012,
+ "name": "City Fairs & Markets Organizer",
+ "function": "Market shopping list with noted prices",
+ "palette": "#8ecae6",
+ "layout": "rail",
+ "port": 60120,
+ "defaults": [
+  60.0,
+  15.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  45.0,
+  5.62,
+  31.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (market stalls and prices)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 44 l8-22 h68 l8 22 q-10 10-21 0 q-11 10-21 0 q-10 10-21 0 q-11 10-21 0 Z M28 58 v38 M92 58 v38 M20 96 h80\" fill=\"none\" stroke=\"#8ecae6\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
