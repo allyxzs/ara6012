@@ -1,0 +1,10 @@
+name: ara6012
+version: 0.1.0
+authors:
+  - allyxzs
+description: "City Fairs & Markets Organizer — Market shopping list with noted prices (ARA 6012, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6012:
+    main: src/main.cr
